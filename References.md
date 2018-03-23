@@ -1,4 +1,4 @@
-> Code points, characters, and runes
+# **Code points, characters, and runes**
 We've been very careful so far in how we use the words "byte" and "character". That's partly because strings hold bytes, and partly because the idea of "character" is a little hard to define. The Unicode standard uses the term "code point" to refer to the item represented by a single value. The code point U+2318, with hexadecimal value 2318, represents the symbol ⌘. (For lots more information about that code point, see its Unicode page.)
 
 To pick a more prosaic example, the Unicode code point U+0061 is the lower case Latin letter 'A': a.
@@ -21,3 +21,7 @@ A string holds arbitrary bytes.
 A string literal, absent byte-level escapes, always holds valid UTF-8 sequences.
 Those sequences represent Unicode code points, called runes.
 No guarantee is made in Go that characters in strings are normalized.
+
+Source: https://blog.golang.org/strings
+
+***
